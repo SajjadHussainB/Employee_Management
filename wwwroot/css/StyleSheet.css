@@ -1,0 +1,36 @@
+﻿
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+#employeesTable th, #employeesTable td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.modal-content {
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+
+    .modal-content:hover {
+        transform: scale(1.01);
+    }
+
+#saveBtn {
+    background: linear-gradient(135deg, #28a745, #198754);
+    border: none;
+}
+
+#cancelBtn {
+    border-radius: 50px;
+}
+
+#btnAdd {
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    border: none;
+    color: #fff;
+}
+
